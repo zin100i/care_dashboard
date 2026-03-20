@@ -1,0 +1,10 @@
+{
+  "name": "care-dashboard",
+  "version": "1.0.0",
+  "scripts": {
+    "convert": "node --max-old-space-size=4096 scripts/convert.js"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}
